@@ -15,7 +15,7 @@ export function Hero() {
   ];
 
   return (
-    <section className="relative overflow-hidden py-16 lg:py-24">
+    <section id="home" className="relative overflow-hidden py-16 lg:py-24">
       {/* Background Decorative Blobs */}
       <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-accent/10 dark:bg-accent/5 rounded-full filter blur-[80px] -z-10 animate-pulse duration-10000" />
       <div className="absolute bottom-10 right-1/4 w-[400px] h-[400px] bg-primary/10 dark:bg-primary/5 rounded-full filter blur-[100px] -z-10 animate-pulse duration-[8000ms]" />

@@ -20,6 +20,9 @@ export function Dock() {
   const pathname = usePathname();
   const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
   
+  // Dynamic Scroll Highlighting
+  const [activeSection, setActiveSection] = useState("Home");
+  
   // Idle state control
   const [isVisible, setIsVisible] = useState(true);
   const [isHovered, setIsHovered] = useState(false);
@@ -31,7 +34,6 @@ export function Dock() {
       clearTimeout(timerRef.current);
     }
     
-    // Only hide if the user is not actively hovering the dock container
     if (!isHovered) {
       timerRef.current = setTimeout(() => {
         setIsVisible(false);
@@ -40,7 +42,6 @@ export function Dock() {
   };
 
   useEffect(() => {
-    // Add mousemove listener to show/hide dock
     window.addEventListener("mousemove", resetTimer);
     resetTimer();
 
@@ -51,6 +52,41 @@ export function Dock() {
       }
     };
   }, [isHovered]);
+
+  // Scroll Spy for Landing Page Sections
+  useEffect(() => {
+    if (pathname !== "/") {
+      if (pathname.startsWith("/blog")) {
+        setActiveSection("Blog");
+      }
+      return;
+    }
+
+    const handleScroll = () => {
+      const scrollPosition = window.scrollY + 200; // Offset for detection
+
+      const homeSection = document.getElementById("home");
+      const experienceSection = document.getElementById("experience");
+      const projectsSection = document.getElementById("projects");
+      const contactSection = document.getElementById("contact");
+
+      if (contactSection && scrollPosition >= contactSection.offsetTop) {
+        setActiveSection("Contact");
+      } else if (projectsSection && scrollPosition >= projectsSection.offsetTop) {
+        setActiveSection("Projects");
+      } else if (experienceSection && scrollPosition >= experienceSection.offsetTop) {
+        setActiveSection("Experience");
+      } else {
+        setActiveSection("Home");
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    // Initial run
+    handleScroll();
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, [pathname]);
 
   return (
     <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none flex items-center justify-center w-full max-w-fit px-4">
@@ -68,7 +104,6 @@ export function Dock() {
             }}
             onMouseLeave={() => {
               setIsHovered(false);
-              // Trigger timer start on leave
               timerRef.current = setTimeout(() => {
                 setIsVisible(false);
               }, 2000);
@@ -77,10 +112,7 @@ export function Dock() {
           >
             {portfolioData.navigation.map((item, idx) => {
               const Icon = ICON_MAP[item.name] || FolderCode;
-              const isActive =
-                item.href === "/"
-                  ? pathname === "/"
-                  : pathname.startsWith(item.href);
+              const isActive = activeSection === item.name;
 
               return (
                 <Link
