@@ -1,0 +1,115 @@
+{
+  "personal": {
+    "name": "Shashank Pandit",
+    "role": "Senior Staff Software Engineer & Architect",
+    "tagline": "Architecting Scale. Crafting Systems.",
+    "bio": "I am a Senior Staff Software Engineer & Architect with over a decade of experience designing fault-tolerant systems, scaling APIs, and creating responsive, elegant frontend experiences.",
+    "experienceYears": "10+",
+    "uptimeSLA": "99.99%",
+    "mentoredEngineers": "15+",
+    "apiRequestsScale": "100M+"
+  },
+  "socials": {
+    "github": "https://github.com",
+    "linkedin": "https://linkedin.com",
+    "twitter": "https://twitter.com",
+    "email": "shashank.pandit@example.com"
+  },
+  "navigation": [
+    { "name": "Home", "href": "/" },
+    { "name": "Experience", "href": "/experience" },
+    { "name": "Projects", "href": "/projects" },
+    { "name": "Blog", "href": "/blog" },
+    { "name": "Contact", "href": "/contact" }
+  ],
+  "terminal": {
+    "welcome": "Welcome to Shashank Pandit's portfolio shell. Type 'help' for commands.",
+    "about": "Shashank Pandit - Senior Staff Software Engineer & Architect with 10+ years of experience. Expert in distributed systems, web architectures, React/Next.js, Node.js, AWS, and Kubernetes.",
+    "skills": {
+      "languages": ["TypeScript", "JavaScript", "Go", "Python", "SQL"],
+      "frameworks": ["React", "Next.js", "Node.js", "Express", "FastAPI"],
+      "devops": ["AWS", "Docker", "Kubernetes", "CI/CD", "Terraform"],
+      "databases": ["PostgreSQL", "Redis", "MongoDB", "ElasticSearch"]
+    },
+    "stats": {
+      "yearsExperience": "10+",
+      "productionSLA": "99.99%",
+      "shippedApps": "30+",
+      "mentoredEngineers": "15+"
+    }
+  },
+  "experience": [
+    {
+      "role": "Senior Staff Software Engineer",
+      "company": "Fintech ScaleUp",
+      "location": "New York, NY (Hybrid)",
+      "duration": "2023 - Present",
+      "description": [
+        "Architected a distributed ledger system handling 5,000 transactions per second (TPS) with 99.999% consistency.",
+        "Redesigned the core database clustering strategy, saving $140,000/month in cloud infrastructure costs.",
+        "Mentored a cross-functional team of 12 engineers in modern system design, DDD, and event-driven architecture."
+      ],
+      "skills": ["Go", "Kubernetes", "AWS", "PostgreSQL", "Kafka", "gRPC"]
+    },
+    {
+      "role": "Lead Systems Architect",
+      "company": "SaaS Enterprise Corp",
+      "location": "San Francisco, CA (Remote)",
+      "duration": "2020 - 2023",
+      "description": [
+        "Led the transition from a legacy monolithic architecture to containerized microservices in AWS.",
+        "Standardized API design practices across 6 independent feature teams, decreasing integration issues by 45%.",
+        "Designed and implemented high-performance real-time analytics pipeline using Apache Flink and Redis."
+      ],
+      "skills": ["TypeScript", "Node.js", "Redis", "Docker", "Terraform", "ScyllaDB"]
+    },
+    {
+      "role": "Senior Full Stack Engineer",
+      "company": "E-Commerce Tech",
+      "location": "Austin, TX (On-site)",
+      "duration": "2018 - 2020",
+      "description": [
+        "Optimized Core Web Vitals for Next.js e-commerce storefront, resulting in a 22% increase in checkout conversions.",
+        "Developed high-traffic checkout microservices using serverless Node.js and DynamoDB.",
+        "Introduced end-to-end testing frameworks (Playwright) which reduced production hotfixes by 70+."
+      ],
+      "skills": ["Next.js", "React", "Node.js", "DynamoDB", "AWS Lambda", "GraphQL"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "HyperLedger Gateway Engine",
+      "description": "High-performance transaction processor capable of processing over 5,000 requests per second with atomic ACID guarantees.",
+      "category": "devops",
+      "tags": ["Go", "Kafka", "PostgreSQL", "Kubernetes", "gRPC"],
+      "github": "https://github.com",
+      "metrics": "5k TPS • 99.999% consistency"
+    },
+    {
+      "title": "Enterprise Core Analytics Platform",
+      "description": "Real-time analytics engine streaming event streams, computing rolling window aggregations, and storing results.",
+      "category": "fullstack",
+      "tags": ["Next.js", "TypeScript", "Redis", "Apache Flink", "Tailwind"],
+      "github": "https://github.com",
+      "demo": "https://google.com",
+      "metrics": "Sub-10ms query times"
+    },
+    {
+      "title": "Edge Cache CDN Balancer",
+      "description": "Custom Reverse Proxy and caching layer built for high traffic media platforms with intelligent purging.",
+      "category": "devops",
+      "tags": ["Rust", "Redis", "Docker", "AWS Route 53"],
+      "github": "https://github.com",
+      "metrics": "85% cache hit rate"
+    },
+    {
+      "title": "Collaborative Whiteboard Canvas",
+      "description": "Real-time collaborative planning space for remote software teams featuring low latency canvas synchronization.",
+      "category": "frontend",
+      "tags": ["React", "HTML5 Canvas", "WebSockets", "Framer Motion"],
+      "github": "https://github.com",
+      "demo": "https://google.com",
+      "metrics": "20ms canvas sync sync"
+    }
+  ]
+}
