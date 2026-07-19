@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ThemeToggle } from "./theme-toggle";
 import { motion, AnimatePresence } from "framer-motion";
@@ -34,8 +35,14 @@ export function Header() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2 group">
-            <div className="h-10 w-10 rounded-xl bg-gradient-to-tr from-primary to-accent flex items-center justify-center text-white shadow-md shadow-accent/20 group-hover:scale-105 transition-transform duration-300">
-              <Code2 className="h-5 w-5" />
+            <div className="h-10 w-10 rounded-xl overflow-hidden relative shadow-md group-hover:scale-105 transition-transform duration-300">
+              <Image
+                src="/logo.png"
+                alt="Shashank Pandit Logo"
+                fill
+                sizes="40px"
+                className="object-cover"
+              />
             </div>
             <div className="flex flex-col">
               <span className="font-bold text-lg leading-none tracking-tight text-zinc-900 dark:text-zinc-50 group-hover:text-accent transition-colors">
