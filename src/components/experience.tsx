@@ -25,7 +25,7 @@ export function Experience() {
             Engineering Timeline
           </h2>
           <p className="mt-4 text-zinc-500 dark:text-zinc-400">
-            A decade of designing high-availability systems, leading teams, and delivering impactful software.
+            A track record of designing high-availability systems, optimizing databases, and delivering impactful software.
           </p>
         </div>
 
@@ -40,7 +40,7 @@ export function Experience() {
               className="relative pl-8 pb-12 last:pb-0"
             >
               {/* Timeline Dot */}
-              <div className="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-white dark:bg-zinc-900 border-4 border-accent flex items-center justify-center shadow-sm" />
+              <div className="absolute-left-[11px] top-1.5 w-5 h-5 rounded-full bg-white dark:bg-zinc-900 border-4 border-accent flex items-center justify-center shadow-sm" />
 
               <div className="flex flex-col gap-1.5">
                 <div className="flex flex-col md:flex-row md:items-center justify-between gap-2">

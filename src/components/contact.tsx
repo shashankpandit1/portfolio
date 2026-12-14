@@ -52,7 +52,7 @@ export function ContactForm() {
             Get In Touch
           </h2>
           <p className="mt-4 text-zinc-500 dark:text-zinc-400">
-            Have a project in mind, want to discuss a staff engineer role, or just talk tech? Drop a line below.
+            Have a project in mind, want to discuss an engineering opportunity, or just talk tech? Drop a line below.
           </p>
         </div>
 
@@ -130,7 +130,7 @@ export function ContactForm() {
                     rows={5}
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    placeholder="Hi Alex, I would love to discuss a project..."
+                    placeholder="Hi Shashank, I would love to discuss an opportunity..."
                     className={`rounded-xl border-zinc-200 dark:border-zinc-800 resize-none ${errors.message ? "border-red-500" : ""}`}
                   />
                   {errors.message && (

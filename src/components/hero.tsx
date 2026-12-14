@@ -8,9 +8,9 @@ import portfolioData from "@/data/portfolio.json";
 
 export function Hero() {
   const METRICS = [
-    { label: "Years Exp", val: portfolioData.personal.experienceYears, icon: Cpu },
+    { label: "Prod Exp", val: portfolioData.personal.experienceYears, icon: Cpu },
     { label: "Prod SLA", val: portfolioData.personal.uptimeSLA, icon: ShieldCheck },
-    { label: "Devs Mentored", val: portfolioData.personal.mentoredEngineers, icon: Users },
+    { label: "Devs Led", val: portfolioData.personal.mentoredEngineers, icon: Users },
     { label: "APIs Scale", val: portfolioData.personal.apiRequestsScale, icon: Zap },
   ];
 
@@ -31,7 +31,7 @@ export function Hero() {
               className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent/15 border border-accent/25 text-accent dark:text-accent font-semibold text-xs"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-accent animate-ping" />
-              Available for Staff Roles & Consulting
+              Available for Software Engineering Roles
             </motion.div>
 
             <motion.h1

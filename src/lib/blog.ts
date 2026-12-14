@@ -31,7 +31,7 @@ title: "Mastering Next.js 15 Performance: Dynamic vs. Static Rendering"
 date: "2026-07-15"
 excerpt: "Deep dive into PPR (Partial Prerendering), server action caching strategies, and optimizing hydration for sub-second page loads."
 tags: ["Next.js", "Performance", "React"]
-author: "Alex Carter"
+author: "Shashank Pandit"
 readTime: "6 min read"
 published: true
 ---

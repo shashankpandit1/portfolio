@@ -6,12 +6,12 @@ import { Footer } from "@/components/footer";
 import { Dock } from "@/components/dock";
 import { Preloader } from "@/components/preloader";
 export const metadata: Metadata = {
-  title: "Shashank Pandit | Senior Staff Software Engineer & Architect",
-  description: "Senior Software Engineer & Architect with 10+ years of experience building high-performance web applications, distributed systems, and clean frontends. Portfolio featuring projects, experience timeline, and engineering blog.",
-  keywords: ["Next.js", "React", "TypeScript", "Software Engineer Portfolio", "Staff Engineer", "Solutions Architect"],
+  title: "Shashank Pandit | Software Engineer",
+  description: "Software Engineer with 6 months of professional experience building high-performance web applications, distributed RESTful APIs, and AI/IoT solutions with Next.js, React, Node.js, and Python.",
+  keywords: ["Next.js", "React", "TypeScript", "Node.js", "Python", "Software Engineer Portfolio", "Shashank Pandit"],
   openGraph: {
-    title: "Shashank Pandit | Senior Staff Software Engineer & Architect",
-    description: "Portfolio of Shashank Pandit showcasing 10+ years of engineering excellence, web architecture, and fullstack applications.",
+    title: "Shashank Pandit | Software Engineer",
+    description: "Portfolio of Shashank Pandit showcasing production engineering experience, AI platforms, IoT solutions, and fullstack applications.",
     type: "website",
     locale: "en_US",
   },
@@ -32,7 +32,7 @@ export default function RootLayout({
         <ThemeProvider defaultTheme="dark">
           <Preloader />
           <Header />
-          <main className="flex-grow pt-24">
+          <main className="grow pt-24">
             {children}
           </main>
           <Footer />

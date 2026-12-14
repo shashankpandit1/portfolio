@@ -3,7 +3,7 @@ title: "Building Resilient Microservices: Patterns and Pitfalls"
 date: "2026-06-20"
 excerpt: "A deep dive into fallback patterns, circuit breakers, rate limiting, and building highly available architectures in production."
 tags: ["Architecture", "System Design", "Microservices"]
-author: "Alex Carter"
+author: "Shashank Pandit"
 readTime: "8 min read"
 published: true
 ---

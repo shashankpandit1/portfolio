@@ -129,7 +129,7 @@ export function Preloader() {
                     className="absolute inset-0 flex items-center justify-center"
                   >
                     <Image
-                      src={`/face-${idx}.png`}
+                      src={`/face${idx}.png`}
                       alt={`Scan frame ${idx}`}
                       fill
                       priority
