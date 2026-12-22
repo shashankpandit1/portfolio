@@ -1,22 +1,13 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from "@/components/ui/card";
-import { Github, ExternalLink, Rocket, Database, Layers } from "lucide-react";
-import portfolioData from "@/data/portfolio.json";
+import { Github, ExternalLink, Rocket, Database, Layers, ArrowRight } from "lucide-react";
+import { getAllProjects } from "@/lib/portfolio";
 
-interface Project {
-  title: string;
-  description: string;
-  category: "frontend" | "fullstack" | "devops";
-  tags: string[];
-  github: string;
-  demo?: string;
-  metrics?: string;
-}
-
-const PROJECTS = portfolioData.projects as Project[];
+const PROJECTS = getAllProjects();
 
 export function Projects() {
   const [filter, setFilter] = useState<"all" | "frontend" | "fullstack" | "devops">("all");
@@ -66,11 +57,16 @@ export function Projects() {
               key={project.title}
               className="flex"
             >
-              <Card className="flex flex-col w-full bg-white dark:bg-zinc-900/40 border border-zinc-200/50 dark:border-zinc-800/40 hover:border-zinc-300 dark:hover:border-zinc-700/60 shadow-sm hover:shadow-md transition-all duration-300 rounded-2xl overflow-hidden group">
+              <Card className="relative flex flex-col w-full bg-white dark:bg-zinc-900/40 border border-zinc-200/50 dark:border-zinc-800/40 hover:border-accent/50 dark:hover:border-accent/50 shadow-sm hover:shadow-md transition-all duration-300 rounded-2xl overflow-hidden group cursor-pointer">
                 <CardHeader className="p-6 pb-4">
                   <div className="flex justify-between items-start gap-4 mb-2">
                     <CardTitle className="text-xl font-bold group-hover:text-accent transition-colors">
-                      {project.title}
+                      <Link
+                        href={`/projects/${project.slug}`}
+                        className="after:absolute after:inset-0 after:z-0 focus:outline-none"
+                      >
+                        {project.title}
+                      </Link>
                     </CardTitle>
                     {project.category === "devops" ? (
                       <Database className="w-5 h-5 text-accent shrink-0" />
@@ -104,25 +100,32 @@ export function Projects() {
                   </div>
                 </CardContent>
 
-                <CardFooter className="p-6 pt-4 border-t border-zinc-100 dark:border-zinc-800/40 flex items-center justify-between">
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="flex items-center gap-1.5 text-xs font-semibold text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-50 transition-colors"
-                  >
-                    <Github className="w-4 h-4" /> Codebase
-                  </a>
-                  {project.demo && (
+                <CardFooter className="p-6 pt-4 border-t border-zinc-100 dark:border-zinc-800/40 flex items-center justify-between gap-4">
+                  <div className="relative z-10 flex items-center gap-4">
                     <a
-                      href={project.demo}
+                      href={project.github}
                       target="_blank"
                       rel="noreferrer"
-                      className="flex items-center gap-1.5 text-xs font-semibold text-accent hover:text-accent/80 transition-colors"
+                      className="flex items-center gap-1.5 text-xs font-semibold text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-50 transition-colors"
                     >
-                      Live Demo <ExternalLink className="w-3.5 h-3.5" />
+                      <Github className="w-4 h-4" /> Codebase
                     </a>
-                  )}
+                    {(project.demoURL || project.demo) && (
+                      <a
+                        href={project.demoURL ?? project.demo}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="flex items-center gap-1.5 text-xs font-semibold text-accent hover:text-accent/80 transition-colors"
+                      >
+                        Live Demo <ExternalLink className="w-3.5 h-3.5" />
+                      </a>
+                    )}
+                  </div>
+
+                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-zinc-500 dark:text-zinc-400 group-hover:text-accent transition-colors">
+                    Details
+                    <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                  </span>
                 </CardFooter>
               </Card>
             </motion.div>

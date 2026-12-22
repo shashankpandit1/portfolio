@@ -1,5 +1,4 @@
 import React from "react";
-import Link from "next/link";
 import { Github, Linkedin, Twitter, Mail } from "lucide-react";
 import portfolioData from "@/data/portfolio.json";
 
@@ -55,12 +54,8 @@ export function Footer() {
           </div>
         </div>
         
-        <div className="flex flex-col sm:flex-row justify-between items-center gap-4 mt-8 pt-8 border-t border-zinc-200/60 dark:border-zinc-800/60 text-xs text-zinc-500 dark:text-zinc-400">
-          <p>© {new Date().getFullYear()} {portfolioData.personal.name}. All rights reserved.</p>
-          <div className="flex gap-6">
-            <Link href="/" className="hover:text-accent transition-colors">Privacy Policy</Link>
-            <Link href="/" className="hover:text-accent transition-colors">Terms of Service</Link>
-          </div>
+        <div className="mt-8 pt-8 border-t border-zinc-200/60 dark:border-zinc-800/60 text-center text-xs text-zinc-500 dark:text-zinc-400">
+          <p>© {new Date().getFullYear()} {portfolioData.personal.name}</p>
         </div>
       </div>
     </footer>

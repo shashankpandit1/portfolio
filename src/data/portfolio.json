@@ -42,64 +42,144 @@
   },
   "experience": [
     {
+      "slug": "employgenai-solutions",
       "role": "Software Engineer",
       "company": "EmployGenAI Solutions",
       "location": "New Delhi, India",
       "duration": "Jul 2025 – Jan 2026",
+      "demoURL": "https://shipcouriers.com/",
+      "metrics": "25% Efficiency Gain • 45% Faster Queries • 99.9% SLA",
+      "overview": "Led core full-stack and backend engineering initiatives at EmployGenAI Solutions, architecting production-grade ERP and CRM modules used across multiple business verticals. Focused on high-throughput REST APIs, database query optimization, and mentoring a 4-engineer Agile squad.",
       "description": [
         "Deployed a production ERP and CRM module across multiple business domains, driving a 25% gain in operational efficiency.",
         "Engineered robust RESTful APIs to process 1,000+ concurrent system records, ensuring high-availability data flow.",
         "Optimized backend database queries, reducing production issues by 30% and accelerating overall system response time by 45%.",
         "Led Agile development sprints for 4 engineers, accelerating delivery timelines by 25% while maintaining 90% code quality."
       ],
+      "highlights": [
+        "Designed modular ERP/CRM domain services supporting multi-tenant workflows and role-based access control.",
+        "Implemented indexed aggregation pipelines and connection pooling to sustain 1,000+ concurrent record operations.",
+        "Established code review standards, sprint ceremonies, and automated API validation for a 4-person engineering team."
+      ],
+      "architecture": [
+        "Frontend: Next.js App Router with modular UI components and optimistic state updates.",
+        "Backend: Node.js & Express.js RESTful microservices behind structured validation middleware.",
+        "Data Layer: Hybrid MongoDB & SQL persistence with indexed query paths and audit logging."
+      ],
       "skills": ["Next.js", "Node.js", "Express.js", "REST APIs", "MongoDB", "SQL", "ERP/CRM"]
     },
     {
+      "slug": "qspiders-data-analyst",
       "role": "Data Analyst Trainee",
       "company": "QSpiders",
       "location": "New Delhi, India",
       "duration": "Apr 2025 – Jul 2025",
+      "demoURL": "",
+      "metrics": "10,000+ Records Analyzed • 40% Faster Turnaround",
+      "overview": "Worked on end-to-end data analysis and automated reporting pipelines, transforming raw operational datasets into executive-ready Power BI dashboards and reproducible Python/SQL workflows.",
       "description": [
         "Analyzed datasets containing 10,000+ records using SQL and Python (Pandas), extracting actionable insights for business decision-making.",
         "Automated data cleaning and transformation pipelines, reducing analysis turnaround time by 40%.",
         "Developed 4+ interactive Power BI dashboards to monitor KPIs, trends, and operational performance metrics.",
         "Collaborated on data-driven reporting workflows, improving visibility into business operations and enabling faster insights."
       ],
+      "highlights": [
+        "Built reusable Python (Pandas) ETL scripts to deduplicate, normalize, and validate 10,000+ row datasets.",
+        "Authored complex SQL joins, window functions, and views for KPI aggregation.",
+        "Delivered 4+ interactive Power BI dashboards with drill-through filters for stakeholder reporting."
+      ],
+      "architecture": [
+        "Ingestion & Cleaning: Python (Pandas) automated transformation scripts.",
+        "Query Layer: Structured SQL queries and materialized reporting views.",
+        "Visualization: Interactive Power BI dashboards tracking operational KPIs."
+      ],
       "skills": ["Python", "Pandas", "SQL", "Power BI", "Data Cleaning", "Pipelines"]
     }
   ],
   "projects": [
     {
+      "slug": "trukaps-ai-content-platform",
       "title": "TruKaps – AI Content Platform",
       "description": "Scalable AI SaaS platform processing 100+ monthly media assets across 10+ languages with microservice architecture, FFmpeg video processing, and Gemini AI automated captions.",
+      "overview": "TruKaps is a production AI SaaS platform built to automate multilingual video captioning and media repurposing. It combines a responsive Next.js frontend with an asynchronous Node.js + FFmpeg media pipeline and Google Gemini AI for context-aware transcription and translation across 10+ languages.",
       "category": "fullstack",
       "tags": ["Next.js", "Node.js", "MongoDB", "Google Gemini AI", "FFmpeg"],
       "github": "https://github.com/shashankpandit1",
-      "metrics": "99.9% Uptime • 50+ Concurrent Users"
+      "demoURL": "https://trukaps.com/",
+      "metrics": "99.9% Uptime • 50+ Concurrent Users",
+      "highlights": [
+        "Automated subtitle generation, timing alignment, and translation across 10+ languages using Google Gemini AI.",
+        "Built a fault-tolerant FFmpeg media processing pipeline handling 100+ monthly video assets.",
+        "Engineered real-time job status tracking and scalable MongoDB metadata indexing for 50+ concurrent users."
+      ],
+      "architecture": [
+        "Client: Next.js & TypeScript dashboard with upload chunking and live caption preview.",
+        "Processing Worker: Node.js microservice orchestrating FFmpeg audio extraction and subtitle burn-in.",
+        "AI Engine: Google Gemini AI API for multilingual transcription, formatting, and semantic segmentation."
+      ]
     },
     {
+      "slug": "blockchain-based-voting-system",
       "title": "Blockchain-Based Voting System",
       "description": "Decentralized voting platform tested with 50+ users, leveraging smart contracts and cryptographic validation to ensure 100% vote immutability with secure identity verification.",
+      "overview": "A tamper-resistant decentralized voting system backed by a filed Utility Patent. Designed to eliminate single points of failure in digital elections by combining smart-contract ballot tallying with cryptographic voter verification and an intuitive React interface.",
       "category": "frontend",
       "tags": ["React.js", "Node.js", "Smart Contracts", "Cryptography", "Web3"],
       "github": "https://github.com/shashankpandit1",
-      "metrics": "100% Immutability • Utility Patent Filed"
+      "demoURL": "",
+      "metrics": "100% Immutability • Utility Patent Filed",
+      "highlights": [
+        "Utility Patent filed for the novel cryptographic voter verification and immutable ballot recording flow.",
+        "Load-tested with 50+ concurrent voters while preserving zero double-voting and 100% auditability.",
+        "Implemented clean Web3 wallet/identity verification UX so non-technical users can cast verifiable votes."
+      ],
+      "architecture": [
+        "Frontend: React.js voting portal with real-time transaction status and cryptographic receipt verification.",
+        "Verification Layer: Node.js identity attestation service issuing one-time cryptographic proofs.",
+        "Ledger: Smart contracts enforcing immutable ballot storage and transparent tally computation."
+      ]
     },
     {
+      "slug": "smart-plant-care-system",
       "title": "Smart Plant Care System",
       "description": "IoT-driven environmental and plant health monitoring system processing 1,000+ daily sensor readings via ESP32 microcontrollers paired with PyTorch machine learning models.",
+      "overview": "An end-to-end IoT and edge-ML precision agriculture platform. ESP32 sensor nodes stream soil moisture, temperature, humidity, and light telemetry to a containerized Flask API, where PyTorch models predict irrigation needs and plant health anomalies—cutting water usage by 35%.",
       "category": "devops",
       "tags": ["Python", "Flask", "PyTorch", "ESP32", "IoT", "Docker"],
       "github": "https://github.com/shashankpandit1",
-      "metrics": "92% ML Accuracy • 35% Water Saved"
+      "demoURL": "",
+      "metrics": "92% ML Accuracy • 35% Water Saved",
+      "highlights": [
+        "Ingests and processes 1,000+ daily telemetry readings from ESP32 microcontrollers in real time.",
+        "Trained PyTorch classification & forecasting models achieving 92% accuracy on plant health diagnostics.",
+        "Containerized the Flask inference service with Docker for reproducible edge/cloud deployment."
+      ],
+      "architecture": [
+        "Edge Hardware: ESP32 microcontrollers polling environmental sensors over Wi-Fi.",
+        "Backend & ML: Dockerized Python/Flask API serving PyTorch inference endpoints.",
+        "Automation: Threshold + ML-driven irrigation triggers reducing water consumption by 35%."
+      ]
     },
     {
+      "slug": "enterprise-erp-crm-engine",
       "title": "Enterprise ERP & CRM Engine",
       "description": "Production-grade enterprise ERP and CRM service suite engineered with high-throughput REST APIs, optimized query pipelines, and role-based access control.",
+      "overview": "A modular enterprise resource planning and customer relationship management engine built for high-concurrency business operations. Features fine-grained RBAC, optimized database query pipelines, and unified RESTful endpoints capable of handling 1,000+ concurrent records.",
       "category": "fullstack",
       "tags": ["Next.js", "Node.js", "Express.js", "REST APIs", "MongoDB", "SQL"],
       "github": "https://github.com/shashankpandit1",
-      "metrics": "1,000+ Concurrent Records • 45% Faster"
+      "demoURL": "",
+      "metrics": "1,000+ Concurrent Records • 45% Faster",
+      "highlights": [
+        "Reduced API response latency by 45% through query restructuring, indexing, and payload optimization.",
+        "Implemented strict role-based access control (RBAC) across finance, inventory, and CRM modules.",
+        "Sustained 1,000+ concurrent system records with 30% fewer production incidents."
+      ],
+      "architecture": [
+        "UI Layer: Next.js enterprise workspace with role-aware navigation and data tables.",
+        "API Gateway: Express.js REST services with JWT/session auth, rate limiting, and schema validation.",
+        "Storage: MongoDB & SQL dual-persistence optimized for transactional integrity and fast reads."
+      ]
     }
   ]
 }

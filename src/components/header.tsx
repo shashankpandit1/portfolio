@@ -37,7 +37,7 @@ export function Header() {
           <Link href="/" className="flex items-center gap-2 group">
             <div className="h-10 w-10 rounded-xl overflow-hidden relative shadow-md group-hover:scale-105 transition-transform duration-300">
               <Image
-                src="/logo.png"
+                src="/portfolio/logo.png"
                 alt="Shashank Pandit Logo"
                 fill
                 sizes="40px"

@@ -13,7 +13,7 @@ export default function NotFound() {
         <div className="md:col-span-5 flex justify-center">
           <div className="relative w-72 h-72 sm:w-80 sm:h-80 drop-shadow-xl hover:rotate-2 transition-transform duration-500">
             <Image
-              src="/not-found.png"
+              src="/portfolio/not-found.png"
               alt="Developer sitting on gears"
               fill
               priority
